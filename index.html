@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QOTD - TechLearn Solutions</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1><i class="fas fa-code"></i> Question of the Day - TechLearn Solutions</h1>
+        <p>Today's Challenge: <span id="currentdate"></span></p>
+    </header>
+    <div class="container">
+        <div class="grid">
+            
+            <div class="sidebar-left">
+                <h3><i class="fas fa-chart-bar"></i> Your Statistics</h3>
+                <div class="stats">
+                    <ul>
+                        <li><strong>Attempts Today:</strong> 1</li>
+                        <li><strong>Success Rate:</strong> 75%</li>
+                        <li><strong>Current Streak:</strong> 5 days</li>
+                        <li><strong>Total Solved:</strong> 42</li>
+                    </ul>
+                </div>
+                <h3><i class="fas fa-trophy"></i> Leaderboard</h3>
+                <div class="leaderboard">
+                    <ul>
+                        <li>Alice <span>98%</span></li>
+                        <li>Bob <span>95%</span></li>
+                        <li>Charlie <span>92%</span></li>
+                        <li>You <span>75%</span></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="main-content">
+                <div class="question">
+                    <div class="question-header">
+                        <div class="streak-badge">
+                          🔥 5-day streak active
+                        </div>
+
+                      <h2 class="question-title">Two Sum</h2>
+                      <span class="difficulty easy">Easy</span>
+                    </div>
+
+                    <div class="problem-statement">
+                        <p>Given an array of integers <code>nums</code> and an integer <code>target</code>, return indices of the two numbers such that they add up to <code>target</code>.</p>
+                        <p>You may assume that each input would have exactly one solution, and you may not use the same element twice.</p>
+                        <p>You can return the answer in any order.</p>
+                        <p><strong>Example:</strong> Input: nums = [2,7,11,15], target = 9<br>Output: [0,1]</p>
+                    </div>
+                </div>
+                <div class="coding-area">
+                    <h3><i class="fas fa-keyboard"></i> Write Your Code</h3>
+                    <textarea id="code-input" placeholder="Write your Python code here...">// Mock code example
+def two_sum(nums, target):
+    # Your solution here
+    pass</textarea>
+                </div>
+                <div class="output-area" id="output">
+                    <p>Output will appear here after running code.</p>
+                </div>
+                <div class="cta-buttons">
+                    <button id="run-btn"><i class="fas fa-play"></i> Run Code</button>
+                    <button id="submit-btn"><i class="fas fa-paper-plane"></i> Submit</button>
+                </div>
+            </div>
+            
+            <div class="sidebar-right">
+                <div class="hints">
+                    <h3><i class="fas fa-lightbulb"></i> Hints</h3>
+                    <p class="hint-toggle" onclick="toggleHint()">Click to reveal hint <i class="fas fa-chevron-down"></i></p>
+                    <div class="hint-content" id="hint-content">
+                        <p>Use a hash map to store indices and check for complements.</p>
+                    </div>
+                </div>
+                <div class="subscribe">
+                    <h3><i class="fas fa-bell"></i> Stay Motivated</h3>
+                    <p>Get daily QOTD notifications!</p>
+                    <input type="email" placeholder="Enter your email">
+                    <button>Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
